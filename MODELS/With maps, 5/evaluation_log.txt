@@ -1,0 +1,37 @@
+Device: cuda
+Model: FractalResNet (WTMM)
+WTMM channels inferred from checkpoint: 6
+Classes: ['bacteria', 'fungi', 'healthy', 'parasites', 'viruses']
+Evaluating: 100%|█████████████████████████████████████████████████████████████████| 3074/3074 [08:39<00:00,  5.92img/s]
+
+Overall accuracy: 0.6773 (2082/3074)
+
+Per-class accuracy:
+  - bacteria     857/1087   (0.7884)
+  - fungi        412/741    (0.5560)
+  - healthy      626/881    (0.7106)
+  - parasites     97/242    (0.4008)
+  - viruses       90/123    (0.7317)
+
+Classification report:
+              precision    recall  f1-score   support
+
+    bacteria     0.7433    0.7884    0.7652      1087
+       fungi     0.7518    0.5560    0.6393       741
+     healthy     0.8482    0.7106    0.7733       881
+   parasites     0.4974    0.4008    0.4439       242
+     viruses     0.2045    0.7317    0.3197       123
+
+    accuracy                         0.6773      3074
+   macro avg     0.6091    0.6375    0.5883      3074
+weighted avg     0.7345    0.6773    0.6940      3074
+
+Confusion matrix (rows=true, cols=pred):
+              bacteria     fungi   healthy parasites   viruses
+bacteria           857        70        60        18        82
+fungi              154       412        24        31       120
+healthy             83        35       626        43        94
+parasites           40        28        23        97        54
+viruses             19         3         5         6        90
+
+Saved confusion matrix to: test_outputs\confusion_matrix.csv

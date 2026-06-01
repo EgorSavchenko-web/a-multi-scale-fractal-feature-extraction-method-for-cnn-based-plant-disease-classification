@@ -1,0 +1,36 @@
+Device: cuda
+Model: Standard ResNet50
+Classes: ['bacteria', 'fungi', 'healthy', 'parasites', 'viruses']
+Evaluating: 100%|█████████████████████████████████████████████████████████████████| 3074/3074 [00:39<00:00, 78.43img/s]
+
+Overall accuracy: 0.8081 (2484/3074)
+
+Per-class accuracy:
+  - bacteria    1031/1087   (0.9485)
+  - fungi        423/741    (0.5709)
+  - healthy      697/881    (0.7911)
+  - parasites    218/242    (0.9008)
+  - viruses      115/123    (0.9350)
+
+Classification report:
+              precision    recall  f1-score   support
+
+    bacteria     0.7961    0.9485    0.8657      1087
+       fungi     0.9236    0.5709    0.7056       741
+     healthy     0.9483    0.7911    0.8626       881
+   parasites     0.5190    0.9008    0.6586       242
+     viruses     0.6928    0.9350    0.7958       123
+
+    accuracy                         0.8081      3074
+   macro avg     0.7760    0.8293    0.7777      3074
+weighted avg     0.8445    0.8081    0.8071      3074
+
+Confusion matrix (rows=true, cols=pred):
+              bacteria     fungi   healthy parasites   viruses
+bacteria          1031        16         3        28         9
+fungi              171       423        29        90        28
+healthy             76        12       697        83        13
+parasites           11         6         6       218         1
+viruses              6         1         0         1       115
+
+Saved confusion matrix to: test_outputs\confusion_matrix.csv
