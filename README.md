@@ -1,6 +1,6 @@
 # Plant Disease Classifier
 
-> **Research context.** This repository is part of an ongoing research project and scientific article about plant disease classification with convolutional neural networks and WTMM-based fractal maps. The code mechanics are intentionally not described line by line here, because the full methodological explanation belongs to the paper: [Plant Disease Classifier research article](https://example.com/plant-disease-classifier-article).
+> **Research context.** This repository is part of an ongoing research project and scientific article about plant disease classification with convolutional neural networks and WTMM-based fractal maps. The code mechanics are intentionally not described line by line here, because the full methodological explanation belongs to the paper: [Plant Disease Classifier research article](https://www.mdpi.com/2504-4990/8/9/273).
 
 > **GitHub-size mock data notice.** The original image datasets, generated WTMM map files, and trained PyTorch checkpoints are too large for a normal GitHub repository. They were replaced with lightweight mock placeholders: dataset folders contain `summary.txt` files instead of images, and model folders contain `best_model.txt` placeholders instead of `best_model.pth` checkpoints. The repository therefore preserves the expected directory layout, scripts, historical metrics, and reproducible commands, but training and evaluation require restoring the real datasets and model files locally.
 
